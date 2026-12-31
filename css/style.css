@@ -455,16 +455,10 @@ table.courses td.code { font-family: var(--font-mono); font-size: .8rem; color: 
 
 /* ============================================================
    11. ANIMATIONS
-   Elements with class "reveal" fade in gently as they scroll
-   into view (handled by js/main.js). If the visitor's system
-   prefers reduced motion, everything appears instantly.
+   The scroll fade-in is switched off: sections with class
+   "reveal" are always visible as soon as the page opens.
    ============================================================ */
-.reveal {
-  opacity: 0;
-  transform: translateY(8px);
-  transition: opacity .3s ease, transform .3s ease;
-}
-.reveal.visible { opacity: 1; transform: none; }
+.reveal { opacity: 1; transform: none; transition: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
